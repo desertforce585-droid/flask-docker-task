@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask & Docker Task</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; }
+        h1 { color: #333; border-bottom: 2px solid #333; padding-bottom: 10px; }
+        li { background: white; margin: 10px 0; padding: 15px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <h1>قائمة الطلاب - إدارة النظم</h1>
+    <ul>
+        {% for student in students %}
+        <li>
+            <strong>الاسم:</strong> {{ student.name }} | 
+            <strong>الرقم الرقمي:</strong> {{ student.id }} | 
+            <strong>التخصص:</strong> {{ student.track }}
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
